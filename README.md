@@ -41,6 +41,6 @@ Inspired by modern fashion, architecture, and street culture, my goal is to capt
 * Licensed Practitioner of the "One More Photo" Technique
 * Professional GQ Background-Staring Specialist
 # Contact Info
-* [Web Page](https://github.com/JoshuaCat13/Nyi-Khant-Han/tree/main)
+* [Web Page](https://github.com/JoshuaCat13/cv-markdown) 
 
 
